@@ -28,19 +28,19 @@ export const navItems = [
 export const skillGroups = [
   {
     title: "Languages",
-    items: ["JavaScript (ES6+)", "Java", "Python"],
+    items: ["JavaScript (ES6+)","TypeScript", "Java", "Python"],
   },
   {
     title: "Frontend",
-    items: ["React.js", "Tailwind CSS", "HTML5", "CSS3"],
+    items: ["React.js", "Tailwind CSS", "HTML5", "CSS3","BootStrap"],
   },
   {
     title: "Backend",
-    items: ["Node.js", "Express.js", "REST APIs"],
+    items: ["Node.JS", "Express.JS", "REST APIs","Next.JS"],
   },
   {
     title: "Databases",
-    items: ["MongoDB", "MySQL"],
+    items: ["MongoDB", "MySQL","Postgres"],
   },
   {
     title: "DevOps & Cloud",
@@ -55,6 +55,8 @@ export const skillGroups = [
       "DSA",
       "OOP",
       "DBMS",
+      "Computer Network",
+      "Operating System",
       "System Design",
       "MVC Architecture",
       "Authentication & Authorization",
